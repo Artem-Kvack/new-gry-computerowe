@@ -1,0 +1,90 @@
+* {
+    font-family: Garamond;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.blok-nagl {
+    background-color: indigo;
+    text-align: center;
+    margin: 2px;
+    border: none;
+}
+
+.blok-lew-sek,
+.blok-praw-sek {
+    background-color: indigo;
+    width: 20%;
+    height: 600px;
+    float: left;
+}
+.praw-inp {
+    
+   color: black;
+   width: 50%;
+   margin-bottom: 20px;
+   
+}
+.lew-list {
+    width: 10%;
+    margin-left: 30px;
+    list-style: disc;
+    margin-bottom: 20px;
+}
+.lew-li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.lew-div {
+    background-color: tomato;
+    border-radius: 50%;
+    padding: 5px;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    
+}
+
+.blok-srod-sek {
+
+   
+    width: 60%;
+    background-color: black;
+    height: 600px;
+    overflow: auto;
+    float: left;
+
+}
+.gra {
+    display: inline-block;
+    text-align: center;
+    padding: 3px;
+}
+.blok-stopki {
+
+    background-color: indigo;
+    height: 150px;
+    clear: both;
+}
+.praw-form {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.praw-label {
+    text-align: center;
+}
+.praw-btn {
+    width: 20%;
+}
+
+button {
+    color: black;
+}
+input {
+    color: black;
+}
